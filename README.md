@@ -38,6 +38,25 @@ My core focus is **Power BI, SQL, Python, Excel, data modelling, and reporting a
 
 ## ⭐ Featured Projects
 
+### 🚨 [Incident SLA & Operational Reporting Analytics](projects/incident-sla-operational-analytics/README.md)
+
+**Enterprise operational analytics case study** focused on transforming recurring incident extracts into standardized **SLA, aging, backlog, priority, status and service-area reports** for PMO and Service Delivery Management teams.
+
+**Highlights:**
+- Designed repeatable SQL-based data transformation and business rules
+- Analyzed incident workload by priority, status and service area
+- Built SLA and aging logic for 10/20/30+ day thresholds
+- Investigated missing and misclassified incidents through root-cause analysis
+- Reconciled source extracts with generated report/pivot results
+- Validated API outputs and report metrics before production rollout
+- Supported operational monitoring of 200+ daily incidents across 8+ service areas
+
+`SQL` `Data Quality` `SLA Analytics` `Aging Analysis` `Root Cause Analysis` `Business Rules` `Operational Reporting`
+
+> **Note:** This is a sanitized portfolio case study. No IBM/client production data, proprietary source code, credentials, internal URLs or confidential information is included.
+
+---
+
 ### 📈 [Demand Forecasting & Inventory Planning](https://github.com/anamikavyada/Demand-forecasting-project)
 
 End-to-end retail demand forecasting using **SQL Server, Python, Pandas, and Prophet**.
